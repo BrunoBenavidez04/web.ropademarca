@@ -1,0 +1,150 @@
+body{
+    margin: 0;
+    background-color: #272727;
+}
+.titulo{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px;
+    color: blueviolet;
+    margin: -40px;
+    padding: px;
+}
+.titulo:hover{
+    color: red;
+    }
+    *::selection{
+        background-color: blue;
+    }
+hr{
+    margin: -24px;
+    width: 70%;
+}
+h2{
+    color: hsl(26, 69%, 72%);
+    text-align: center;
+    font-family: 'Times New Roman';
+    font-size: 40px;
+}
+div{
+    width: 300px;
+    text-align: center;
+    background-color: hsl(26, 69%, 72%) ;
+}
+img[src$=jpg]{
+    width: 250px;
+    height: 260px;
+    border-radius: 50px;
+    background-size: cover;
+    filter: drop-shadow(0px 0px 10px black );
+}
+section{
+    display: flex;
+    margin: 20px;
+    column-gap: 70px;
+    justify-content: center;
+}
+img[src$=png]{ 
+    width: 220px;
+    height: 260px;
+    border-radius: 50px;
+    background-size: cover;
+    filter: drop-shadow(0px 0px 10px black );
+}
+h2:hover{
+    color: blueviolet;
+}
+
+
+
+
+
+
+
+
+p{
+    text-align: center;
+    margin: 12px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+
+
+
+.america{
+    width: 1200px;
+    margin: auto;
+    padding: auto;
+}
+.argentina:hover{
+    color: rgb(0, 195, 255);
+}
+.alemania:hover{
+color: red;
+}
+.italia:hover{
+    color: green;
+}
+
+
+
+
+
+.ing{
+    width: 50%;
+    background-color: beige;
+}
+
+h6{
+    font-size: 30px;
+    color: wheat;
+}
+
+h5{
+    font-size: 30px;
+    color: wheat;
+}
+ol{
+    color: wheat;
+}
+
+.selecciones{
+        width: 1200px;
+    margin: auto;
+    padding: auto;
+}
+.francia:hover{
+    color: blue;
+}
+.uruguay:hover{
+    color: white;
+}
+.noruega:hover{
+    color: red;
+}
+
+
+.clubes{
+    width: 1200px;
+    margin: auto;
+    padding: auto;
+}
+.barca:hover{
+color: brown;
+}
+.inter:hover{
+    color: yellow;
+}
+.atleti:hover{
+    color: red;
+}
+
+.river:hover{
+color: red;
+}
+.juve:hover{
+    color: white;
+}
+.liver:hover{
+    color: red;
+}
